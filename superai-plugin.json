@@ -1,0 +1,30 @@
+{
+  "id": "superai-36",
+  "slug": "markitdown-docdiff",
+  "name_en": "SuperAI DocDiff Studio",
+  "name_zh": "SuperAI 文档比对通",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "docs",
+    "diff",
+    "markdown",
+    "office",
+    "contract",
+    "文档比对",
+    "版本差异",
+    "格式转换"
+  ],
+  "summary_en": "Offline multi-format document converter and clause-level diff viewer highlighting material version changes.",
+  "summary_zh": "离线多格式文档转 Markdown 与条款级版本差异比对、重点变更高亮审阅工具。",
+  "homepage": "https://superai.fan/plugins/markitdown-docdiff",
+  "repository": "https://github.com/superai-fan/superai-36-markitdown-docdiff",
+  "zero_trust_verified": true
+}
